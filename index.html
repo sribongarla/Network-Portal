@@ -1,0 +1,442 @@
+<!-- <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Network Tools Portal</title>
+  <meta name="description" content="Centralized Network Tools Portal" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --shadow: rgba(15,23,42,0.08);
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, Arial;
+      background: var(--bg);
+      color: #0f172a;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+    }
+    .wrap {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 2px 6px var(--shadow);
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid #e2e8f0;
+    }
+    .card:hover {
+      background: #f1f5f9;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      font-size: 20px;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 16px;
+      flex-grow: 1;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      text-align: center;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Network Tools Portal</h1>
+  </header>
+
+  <div class="wrap">
+    <div class="grid">
+      <div class="card" onclick="openTool('https://npmjs.com')">
+        <h2>NPM</h2>
+        <p>Node package management and libraries.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://ncm.example.com')">
+        <h2>NCM</h2>
+        <p>Network Configuration Management tool.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://te.example.com')">
+        <h2>TE</h2>
+        <p>Traffic Engineering and monitoring.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://storesmap.example.com')">
+        <h2>Stores Map</h2>
+        <p>Mapping and store locations portal.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://lbportal.example.com')">
+        <h2>LB Portal</h2>
+        <p>Load Balancer management dashboard.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://dcim.example.com')">
+        <h2>DCIM</h2>
+        <p>Data Center Infrastructure Management.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://awx.example.com')">
+        <h2>AWX</h2>
+        <p>Automation and orchestration via AWX.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://gitlab.com')">
+        <h2>GitLab</h2>
+        <p>Git repositories and DevOps pipeline.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://jenkins.io')">
+        <h2>Jenkins</h2>
+        <p>CI/CD pipeline and job automation.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://terraform.io')">
+        <h2>Terraform</h2>
+        <p>Infrastructure as Code management.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://app.terraform.io')">
+        <h2>Terraform Cloud</h2>
+        <p>Cloud-managed Terraform workflows.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://dashboard.meraki.com')">
+        <h2>Meraki Dashboard</h2>
+        <p>Cloud-managed networking platform.</p>
+        <a class="btn">Open</a>
+      </div>
+      <div class="card" onclick="openTool('https://versa.example.com')">
+        <h2>Versa</h2>
+        <p>Secure SD-WAN and SASE platform.</p>
+        <a class="btn">Open</a>
+      </div>
+    </div>
+    <footer>
+      Centralized Network Tools Portal © 2025
+    </footer>
+  </div>
+
+  <script>
+    function openTool(url) {
+      const w = window.open(url, '_blank');
+      if (!w) alert('Popup blocked — please allow popups.');
+    }
+  </script>
+</body>
+</html> -->
+ 
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Network Tools Portal</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --shadow: rgba(0,0,0,0.06);
+      --radius: 14px;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: #1e293b;
+    }
+    header {
+      background: linear-gradient(90deg, #2563eb, #3b82f6);
+      color: #fff;
+      padding: 16px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+    }
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      gap: 24px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      position: relative;
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #fff;
+      transition: width 0.3s ease;
+    }
+    nav a:hover::after {
+      width: 100%;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 6px 14px var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+      text-align: center;
+      border: 1px solid #e2e8f0;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    }
+    .card img {
+      height: 48px;
+      margin-bottom: 12px;
+    }
+    .card h2 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: scale(1.05);
+    }
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: var(--muted);
+      font-size: 14px;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Network Tools Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <div class="grid">
+      <!-- NPM -->
+      <div class="card" onclick="openTool('https://npmjs.com')">
+        <img src="https://seeklogo.com/images/N/npm-logo-01B8642EDD-seeklogo.com.png" alt="NPM">
+        <h2>NPM</h2>
+        <p>Node package management and libraries.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- NCM -->
+      <div class="card" onclick="openTool('https://ncm.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="NCM">
+        <h2>NCM</h2>
+        <p>Network Configuration Management tool.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- TE -->
+      <div class="card" onclick="openTool('https://te.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/992/992651.png" alt="TE">
+        <h2>TE</h2>
+        <p>Traffic Engineering and monitoring.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Stores Map -->
+      <div class="card" onclick="openTool('https://storesmap.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Stores Map">
+        <h2>Stores Map</h2>
+        <p>Mapping and store locations portal.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- LB Portal -->
+      <div class="card" onclick="openTool('https://lbportal.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/565/565547.png" alt="LB Portal">
+        <h2>LB Portal</h2>
+        <p>Load Balancer management dashboard.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- DCIM -->
+      <div class="card" onclick="openTool('https://dcim.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/639/639394.png" alt="DCIM">
+        <h2>DCIM</h2>
+        <p>Data Center Infrastructure Management.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- AWX -->
+      <div class="card" onclick="openTool('https://awx.example.com')">
+        <img src="https://cdn-icons-png.flaticon.com/512/3524/3524659.png" alt="AWX">
+        <h2>AWX</h2>
+        <p>Automation and orchestration via AWX.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- GitLab -->
+      <div class="card" onclick="openTool('https://gitlab.com')">
+        <img src="https://about.gitlab.com/images/press/logo/png/gitlab-logo-500.png" alt="GitLab">
+        <h2>GitLab</h2>
+        <p>Git repositories and DevOps pipeline.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Jenkins -->
+      <div class="card" onclick="openTool('https://jenkins.io')">
+        <img src="https://www.jenkins.io/images/logos/jenkins/jenkins.png" alt="Jenkins">
+        <h2>Jenkins</h2>
+        <p>CI/CD pipeline and job automation.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Terraform -->
+      <div class="card" onclick="openTool('https://terraform.io')">
+        <img src="https://www.datocms-assets.com/2885/1629941242-brandhcterraformverticalcolor.svg" alt="Terraform">
+        <h2>Terraform</h2>
+        <p>Infrastructure as Code management.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Terraform Cloud -->
+      <div class="card" onclick="openTool('https://app.terraform.io')">
+        <img src="https://www.datocms-assets.com/2885/1629941242-brandhcterraformverticalcolor.svg" alt="Terraform Cloud">
+        <h2>Terraform Cloud</h2>
+        <p>Cloud-managed Terraform workflows.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Meraki -->
+      <div class="card" onclick="openTool('https://dashboard.meraki.com')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Cisco_Meraki_logo.svg" alt="Meraki">
+        <h2>Meraki Dashboard</h2>
+        <p>Cloud-managed networking platform.</p>
+        <a class="btn">Open</a>
+      </div>
+
+      <!-- Versa -->
+      <div class="card" onclick="openTool('https://versa.example.com')">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Versa_Networks_logo.png" alt="Versa">
+        <h2>Versa</h2>
+        <p>Secure SD-WAN and SASE platform.</p>
+        <a class="btn">Open</a>
+      </div>
+    </div>
+
+    <footer>
+      Centralized Network Tools Portal © 2025
+    </footer>
+  </div>
+
+  <script>
+    function openTool(url) {
+      const w = window.open(url, '_blank');
+      if (!w) alert('Popup blocked — please allow popups.');
+    }
+  </script>
+</body>
+</html>
